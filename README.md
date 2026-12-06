@@ -2,6 +2,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,30&text=H4CKERSTARK1&fontColor=ffffff&fontSize=50&animation=fadeIn"/>
 </p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=h4ckerstark1&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178557272%3Fu%3Da0f1ae0a591ff8fdc5ece6fdd007cd778b25a03f%26v%3D4" alt="h4ckerstark1 hero visual" />
+</p>
+
 #  </> WHOAMI
 
 ```yaml
@@ -105,7 +109,7 @@ Country   : India 🇮🇳
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=h4ckerstark1&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+<img src="https://github-trophies.vercel.app/?username=h4ckerstark1&theme=lightblue&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
 
