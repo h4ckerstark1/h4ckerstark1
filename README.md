@@ -101,16 +101,13 @@ Country   : India 🇮🇳
 
 </div>
 
+## 🏆 `> unlock --achievements`
 
 <div align="center">
 
-# <img src="https://img.shields.io/badge/GitHub%20Trophies-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=h4ckerstark1&theme=algolia&no-frame=true&margin-w=12&margin-h=12"/>
+<img src="https://github-trophies.vercel.app/?username=h4ckerstark1&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
-
----
 
 <h2 align="center">🚀 Featured Engineering Projects</h2>
 
