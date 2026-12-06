@@ -1,3 +1,4 @@
+
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,30&text=H4CKERSTARK1&fontColor=ffffff&fontSize=50&animation=fadeIn"/>
 </p>
@@ -199,13 +200,10 @@ Student Room & PG Finder — students search their college and find verified nea
 ---
 
 <div align="center">
-
-## 🐍 Contribution Snake
-
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4ckerstark1/h4ckerstark1/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4ckerstark1/h4ckerstark1/output/github-contribution-grid-snake.svg">
-<img alt="github contribution snake" src="https://raw.githubusercontent.com/h4ckerstark1/h4ckerstark1/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=h4ckerstark1&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=h4ckerstark1&theme=github-dark&mode=dark" />
+  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=h4ckerstark1&theme=github-dark&mode=dark" width="100%" />
 </picture>
 
 </div>
