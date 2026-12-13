@@ -1,4 +1,4 @@
-   ##  $H4CKER
+  ##  $H4CKER
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,30&text=H4CKERSTARK1&fontColor=ffffff&fontSize=50&animation=fadeIn"/>
 </p>
@@ -114,6 +114,18 @@ Country   : India 🇮🇳
 
 </div>
 
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/map-graph?username=h4ckerstark1&amp;mode=light&amp;v=2026-12-13"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/map-graph?username=h4ckerstark1&amp;mode=dark&amp;v=2026-12-13"
+    width="100%"
+    alt="Ayush's GitHub Project Map"
+  />
+</picture>
+
 <h2 align="center">🚀 Featured Engineering Projects</h2>
 
 ### 🤖 ARK - Local AI Assistant
@@ -211,6 +223,9 @@ Student Room & PG Finder — students search their college and find verified nea
 ---
 
 <div align="center">
+
+
+
 
 ### 💙 Thanks for visiting my profile
 
